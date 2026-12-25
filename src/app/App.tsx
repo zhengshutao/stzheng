@@ -7,6 +7,7 @@ import gradAvatar from "@/assets/grad-avatar.png";
 import aecDailyLogo from "@/assets/logos/aec-daily-logo.jpeg";
 import adpLogo from "@/assets/logos/adp-logo.jpg";
 import netdragonLogo from "@/assets/logos/netdragon-logo.png";
+import tooperLogo from "@/assets/logos/tooper-logo.png";
 import { supabase } from "@/app/lib/supabase";
 import {
   ChevronLeft, ChevronRight, X, Send, Download, ExternalLink,
@@ -23,8 +24,8 @@ const SECTION_IDS = ["home", "profile", "journey", "skills", "projects", "contac
 const JOURNEY = [
   {
     year: "2024",
-    period: "Full-time \nMay 2024 – Present",
-    role: "Full Stack Engineer",
+    period: "Full-time \nMay 2024 – Nov 2026",
+    role: "Developer",
     company: "AEC Daily · Newmarket, ON",
     logo: aecDailyLogo,
     bullets: [
@@ -36,8 +37,21 @@ const JOURNEY = [
   },
   {
     year: "2023",
+    period: "Full-time contract\nDec 2023 – May 2024",
+    role: "Software Engineer",
+    company: "Tooper Pro-LED Lighting · Scarborough, ON",
+    logo: tooperLogo,
+    bullets: [
+      "Designed and developed content management software for LED displays, enabling users to upload images, enter and edit text, and set the visual effects shown on screen.",
+      "Developed and maintained software functions for LED display devices, testing them on panels of different specifications and batches to ensure images, text, and animations displayed properly.",
+      "Tested software and hardware integration, identified the causes of compatibility problems, and adapted and optimized the programs based on the results, including for a new batch of supplier panels.",
+      "Fixed software defects and issues found in actual use, and kept the software updated.",
+    ],
+  },
+  {
+    year: "2023",
     period: "Internship\nJan – Apr 2023",
-    role: "Full Stack Engineer Intern",
+    role: "QA & Developer",
     company: "AEC Daily · Newmarket, ON",
     logo: aecDailyLogo,
     bullets: [
@@ -504,10 +518,10 @@ function ProfileSection() {
 
   const tabContent = [
     {
-      bio: "Backend-focused Full-Stack Software Engineer with 3+ years of hands-on experience building and maintaining enterprise SaaS, calendar synchronization systems, and production web platforms. Experienced in designing PostgreSQL-backed systems, developing scalable REST APIs, and remediating security vulnerabilities including SQL injection and privilege escalation. Comfortable owning systems end to end—from requirements gathering and schema design through implementation, testing, and deployment—and translating ambiguous business needs into reliable, maintainable solutions.",
+      bio: "Backend-focused Software Engineer with 3+ years of hands-on experience building and maintaining enterprise SaaS, calendar synchronization systems, and production web platforms. Experienced in designing PostgreSQL-backed systems, developing scalable REST APIs, and remediating security vulnerabilities including SQL injection and privilege escalation. Comfortable owning systems end to end—from requirements gathering and schema design through implementation, testing, and deployment—and translating ambiguous business needs into reliable, maintainable solutions.",
       extras: (
         <div className="grid grid-cols-2 gap-3 mt-4">
-          {[["SPECIALTY","Full-Stack / Mobile"],["LOCATION","Toronto, Canada"],["STATUS","Open to Work"],["FOCUS","Scalable Web Apps"]].map(([k,v])=>(
+          {[["SPECIALTY","Software / Mobile"],["LOCATION","Toronto, Canada"],["STATUS","Open to Work"],["FOCUS","Scalable Web Apps"]].map(([k,v])=>(
             <div key={k} style={{ border:"1px solid rgba(139,92,246,0.15)", borderRadius: 4, padding: "8px 10px" }}>
               <div className="text-[9px] tracking-widest mb-1" style={{ ...mono, color: "#4a5568" }}>{k}</div>
               <div className="text-xs" style={{ ...body, color: "#c4cde0" }}>{v}</div>
@@ -602,7 +616,7 @@ function ProfileSection() {
               <div className="flex-1 min-w-0">
                 <div className="text-[10px] tracking-widest mb-1" style={{ ...mono, color: "#4a5568" }}>DESIGNATION</div>
                 <div className="text-2xl font-black text-white mb-0.5" style={display}>SHUTAO</div>
-                <div className="text-sm mb-2" style={{ ...body, color: "#a78bfa" }}>Software Engineer · Full Stack Engineer</div>
+                <div className="text-sm mb-2" style={{ ...body, color: "#a78bfa" }}>Software Engineer</div>
                 <div className="flex items-center gap-1 text-xs" style={{ ...mono, color: "#6b7fa8" }}>
                   <MapPin size={11} />
                   Toronto, CA
